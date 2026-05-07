@@ -1,0 +1,14 @@
+{
+  "name": "cat-station-docs",
+  "version": "1.0.0",
+  "description": "CAT Station Frontend Track Documentation",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.1.0",
+    "vue": "^3.4.21"
+  }
+}
