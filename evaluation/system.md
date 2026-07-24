@@ -1,4 +1,4 @@
-# 📊 Evaluation System
+# Evaluation System
 
 ## Overview
 The evaluation is designed to be **encouraging, not punishing**. Students should feel motivated to improve, not stressed about grades.
@@ -33,8 +33,8 @@ The evaluation is designed to be **encouraging, not punishing**. Students should
 Used at the start of sessions for recap. Not counted toward final grade but track understanding.
 
 ## Certificate Requirements
-- ✅ Attend at least 5/7 sessions
-- ✅ Submit final FlowSpace project (deployed)
-- ✅ Score at least 60% overall
-- ✅ Complete at least 50% of home tasks
+-  Attend at least 5/7 sessions
+-  Submit final FlowSpace project (deployed)
+-  Score at least 60% overall
+-  Complete at least 50% of home tasks
 

@@ -4,7 +4,7 @@
 
 ## What Is This?
 
-CAT Station Frontend Track is a **7-session bootcamp** designed for the CAT Student Activity. Over 7 intensive sessions (3 hours each), you'll go from zero to deploying a real website.
+CAT Station Frontend Track is a **7-session bootcamp** designed for the **CAT Reloaded** team. Over 7 intensive sessions (3 hours each), you'll go from zero to deploying a real website.
 
 ## The Project: FlowSpace
 
@@ -22,34 +22,34 @@ Throughout the bootcamp, you build **one project** — FlowSpace, a modern SaaS 
 
 ## What You'll Learn
 
-- ✅ HTML5 semantic structure
-- ✅ Modern CSS (Flexbox, Grid, animations)
-- ✅ Responsive design (mobile-first)
-- ✅ JavaScript fundamentals (ES6+)
-- ✅ DOM manipulation & events
-- ✅ Fetch API & async/await
-- ✅ Git & GitHub workflow
-- ✅ Deployment (Vercel / GitHub Pages)
-- ✅ AI tools for developers
-- ✅ Reading Figma designs
+- HTML5 semantic structure
+- Modern CSS (Flexbox, Grid, animations)
+- Responsive design (mobile-first)
+- JavaScript fundamentals (ES6+)
+- DOM manipulation & events
+- Fetch API & async/await
+- Git & GitHub workflow
+- Deployment (Vercel / GitHub Pages)
+- AI tools for developers
+- Reading Figma designs
 
 ## Prerequisites
 
 - A laptop with VS Code installed
 - Chrome browser
-- Zero prior coding experience required!
+- Zero prior coding experience required
 
 ## Session Format
 
 Each 3-hour session follows this pattern:
 
 ```
-0:00 - 0:10  → Recap quiz from last session
-0:10 - 0:50  → Teaching block 1
-0:50 - 1:10  → Practice exercises
-1:10 - 1:20  → ☕ Break
-1:20 - 2:00  → Teaching block 2
-2:00 - 2:30  → Hands-on coding
-2:30 - 2:50  → Apply to FlowSpace
-2:50 - 3:00  → Homework + next session teaser
+0:00 - 0:10  -> Recap quiz from last session
+0:10 - 0:50  -> Teaching block 1
+0:50 - 1:10  -> Practice exercises
+1:10 - 1:20  -> Break
+1:20 - 2:00  -> Teaching block 2
+2:00 - 2:30  -> Hands-on coding
+2:30 - 2:50  -> Apply to FlowSpace
+2:50 - 3:00  -> Homework + next session teaser
 ```

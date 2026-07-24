@@ -1,19 +1,19 @@
-# 💼 Career Guidance for Frontend Developers
+# Career Guidance for Frontend Developers
 
 ## Your Learning Path After the Bootcamp
 
 ```
-✅ You Are Here: HTML + CSS + JavaScript
+ You Are Here: HTML + CSS + JavaScript
         ↓
-📚 Next Step: Learn React.js (or Vue.js)
+ Next Step: Learn React.js (or Vue.js)
         ↓
-🔧 Then: State Management (Context API, Redux)
+ Then: State Management (Context API, Redux)
         ↓
-🌐 Then: Backend Basics (Node.js + Express)
+ Then: Backend Basics (Node.js + Express)
         ↓
-🗄️ Then: Databases (MongoDB or PostgreSQL)
+️ Then: Databases (MongoDB or PostgreSQL)
         ↓
-🚀 Goal: Full-Stack Developer
+ Goal: Full-Stack Developer
 ```
 
 ## Building Your Portfolio

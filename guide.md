@@ -1,4 +1,4 @@
-# 🗺️ CAT Station Frontend Track — How to Use This Repo
+# ️ CAT Station Frontend Track — How to Use This Repo
 
 > **This guide explains the 99-file system and how to navigate it as an instructor, mentor, or contributor.**
 
@@ -7,12 +7,12 @@
 ## The Big Picture — 5 Layers
 
 ```
-🏢 LAYER 5: Resources & Evaluation (student-facing supplements)
-🏢 LAYER 4: Project Stages (working code students can reference)
-🏢 LAYER 3: Mentor Notes (for teaching assistants)
-🏢 LAYER 2: Sessions (THE CORE — 7 folders, 8-9 files each)
-🏢 LAYER 1: Roadmap (the blueprint — read this FIRST)
-🏗️ FOUNDATION: README.md (entry point)
+ LAYER 5: Resources & Evaluation (student-facing supplements)
+ LAYER 4: Project Stages (working code students can reference)
+ LAYER 3: Mentor Notes (for teaching assistants)
+ LAYER 2: Sessions (THE CORE — 7 folders, 8-9 files each)
+ LAYER 1: Roadmap (the blueprint — read this FIRST)
+️ FOUNDATION: README.md (entry point)
 ```
 
 ---
@@ -38,11 +38,11 @@ Each session folder has **8-9 files**:
 | 2 | `session-plan.md` | Minute-by-minute 3-hour timeline | Instructor | DURING session (your clock) |
 | 3 | `teaching-script.md` | Full instructor script — what to SAY *(Sessions 4-5 only)* | Instructor | DURING session (your voice) |
 | 4 | `exercises.md` | In-session activities students do during practice | Students + Mentors | During practice blocks |
-| 5 | `tasks.md` | HOME tasks (🟢 Easy, 🟡 Medium, 🔴 Challenge) | Students | After session (homework) |
+| 5 | `tasks.md` | HOME tasks ( Easy,  Medium,  Challenge) | Students | After session (homework) |
 | 6 | `code-snippets.md` | All code examples in one place | Instructor + Students | During session for reference |
 | 7 | `mentor-guide.md` | What mentors should watch for, analogies, how to help | Teaching Assistants | Before & during session |
 | 8 | `slides-outline.md` | Slide-by-slide content outline | Slide maker | Before session |
-| 9 | `common-mistakes.md` | Beginner errors with ❌ wrong vs ✅ correct examples | Mentors + Students | During & after session |
+| 9 | `common-mistakes.md` | Beginner errors with  wrong vs  correct examples | Mentors + Students | During & after session |
 
 ### How the Files Work Together
 

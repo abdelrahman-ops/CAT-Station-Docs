@@ -1,9 +1,9 @@
-# 🤖 AI Usage Guidelines for Frontend Developers
+# AI Usage Guidelines for Frontend Developers
 
 ## The Golden Rule
 > **AI is your copilot, not your pilot. YOU must understand every line of code.**
 
-## ✅ Good Uses of AI
+## Good Uses of AI
 
 ### 1. Debugging
 Copy the error + your code and ask AI to explain what went wrong:
@@ -21,7 +21,7 @@ Copy the error + your code and ask AI to explain what went wrong:
 ### 5. Understanding Errors
 > "What does this error mean? `Uncaught ReferenceError: x is not defined`"
 
-## ❌ Bad Uses of AI
+## Bad Uses of AI
 
 ### 1. "Build Me a Website"
 - You learn nothing

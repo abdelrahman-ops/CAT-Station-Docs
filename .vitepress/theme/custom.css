@@ -10,6 +10,13 @@
 
   --vp-font-family-base: 'Inter', sans-serif;
   --vp-font-family-mono: 'Space Grotesk', monospace;
+  --vp-nav-bg-color: rgba(255, 255, 255, 0.9);
+  --vp-sidebar-bg-color: #ffffff;
+}
+
+.dark {
+  --vp-nav-bg-color: rgba(10, 10, 10, 0.9);
+  --vp-sidebar-bg-color: #121212;
 }
 
 body {
@@ -24,48 +31,98 @@ body {
   background: radial-gradient(circle at top right, #0a0a0a 0%, #111111 50%, #1a1a1a 100%);
 }
 
-/* Glassmorphism */
-:root {
-  --vp-nav-bg-color: transparent;
-  --vp-sidebar-bg-color: transparent;
-  --vp-c-bg-alt: transparent !important;
-  --vp-c-bg: transparent !important;
-}
-
+/* Glassmorphism for page background elements only */
 .VPApp,
 .VPContent,
 .VPDoc,
 .VPDocAside,
 .aside,
-.aside-bg,
-.VPLocalNav,
-.VPLocalNavOutlineDropdown {
+.aside-bg {
   background-color: transparent !important;
   background: transparent !important;
 }
 
 /* Navbar Glass */
 .VPNavBar {
-  background: rgba(255, 255, 255, 0.85) !important;
+  background: rgba(255, 255, 255, 0.9) !important;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+  z-index: 50 !important;
 }
 
 .dark .VPNavBar {
-  background: rgba(10, 10, 10, 0.85) !important;
+  background: rgba(10, 10, 10, 0.9) !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
 }
 
-/* Sidebar Glass */
+/* Ensure Logo in Navbar displays sharply at appropriate height */
+.VPNavBarTitle .logo {
+  height: 28px !important;
+  margin-right: 8px !important;
+}
+
+/* Sidebar Styling — Solid & Always Above Backdrop */
 .VPSidebar {
-  background: rgba(255, 255, 255, 0.55) !important;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: #ffffff !important;
+  border-right: 1px solid rgba(0, 0, 0, 0.08) !important;
+  z-index: 60 !important;
 }
 
 .dark .VPSidebar {
-  background: rgba(10, 10, 10, 0.55) !important;
+  background: #121212 !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  z-index: 60 !important;
+}
+
+/* Sticky Mobile Local Navigation Header Fix */
+.VPLocalNav {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  z-index: 45 !important;
+}
+
+.dark .VPLocalNav {
+  background: rgba(18, 18, 18, 0.95) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  z-index: 45 !important;
+}
+
+.VPLocalNavOutlineDropdown {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+  z-index: 70 !important;
+}
+
+.dark .VPLocalNavOutlineDropdown {
+  background: #181818 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6) !important;
+  z-index: 70 !important;
+}
+
+/* Mobile Nav Drawer Screen Overlay */
+.VPNavScreen {
+  background: #ffffff !important;
+  z-index: 55 !important;
+}
+
+.dark .VPNavScreen {
+  background: #101010 !important;
+  z-index: 55 !important;
+}
+
+/* Backdrop Overlay — Sits strictly behind Sidebar & Modals */
+.VPBackdrop {
+  background: rgba(0, 0, 0, 0.65) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  z-index: 40 !important;
 }
 
 /* Code Blocks — Dark editor look */
@@ -119,10 +176,6 @@ p code, li code, td code {
 }
 
 /* Hero Section */
-.VPHomeHero .main {
-  text-align: center !important;
-}
-
 .VPHomeHero .name {
   font-weight: 900 !important;
   letter-spacing: -2px !important;
@@ -130,11 +183,7 @@ p code, li code, td code {
 
 .VPHomeHero .tagline {
   font-weight: 300 !important;
-  opacity: 0.75;
-}
-
-.VPHomeHero .actions {
-  justify-content: center !important;
+  opacity: 0.85;
 }
 
 :root {
@@ -143,7 +192,9 @@ p code, li code, td code {
 }
 
 .home-hero-image {
-  filter: drop-shadow(0 0 40px rgba(220, 38, 38, 0.3));
+  filter: drop-shadow(0 0 35px rgba(220, 38, 38, 0.25));
+  max-height: 240px !important;
+  margin: 0 auto;
 }
 
 /* Buttons */
@@ -177,7 +228,7 @@ p code, li code, td code {
 
 /* Feature Cards */
 .VPFeature {
-  background: rgba(255, 255, 255, 0.7) !important;
+  background: rgba(255, 255, 255, 0.8) !important;
   border: 1px solid rgba(0, 0, 0, 0.05) !important;
   border-radius: 16px !important;
   transition: all 0.3s ease !important;
@@ -274,4 +325,152 @@ p code, li code, td code {
 
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(220, 38, 38, 0.5);
+}
+
+/* ======================================== */
+/* OPAQUE SEARCH MODAL & OVERLAY FIX       */
+/* ======================================== */
+
+/* Search Modal Container */
+.VPLocalSearchBox {
+  background: #ffffff !important;
+  border: 1px solid rgba(220, 38, 38, 0.25) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35) !important;
+  z-index: 201 !important;
+}
+
+.dark .VPLocalSearchBox {
+  background: #141414 !important;
+  border: 1px solid rgba(220, 38, 38, 0.35) !important;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.85) !important;
+  z-index: 201 !important;
+}
+
+/* Ensure Search Modal search input & header background are solid */
+.VPLocalSearchBox .search-keyboard-shortcuts,
+.VPLocalSearchBox .search-input {
+  background: #f4f4f5 !important;
+}
+
+.dark .VPLocalSearchBox .search-keyboard-shortcuts,
+.dark .VPLocalSearchBox .search-input {
+  background: #1e1e1e !important;
+}
+
+/* Ensure search list & items have solid non-transparent background */
+.VPLocalSearchBox .results-item,
+.VPLocalSearchBox .result {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  border-radius: 8px !important;
+}
+
+.dark .VPLocalSearchBox .results-item,
+.dark .VPLocalSearchBox .result {
+  background: #1a1a1a !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.VPLocalSearchBox .results-item.selected,
+.VPLocalSearchBox .result.selected,
+.dark .VPLocalSearchBox .results-item.selected,
+.dark .VPLocalSearchBox .result.selected {
+  background: rgba(220, 38, 38, 0.15) !important;
+  border-color: var(--vp-c-brand-1) !important;
+}
+
+/* Opaque Dropdowns & Flyouts */
+.VPMenu,
+.VPFlyout {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+  z-index: 100 !important;
+}
+
+.dark .VPMenu,
+.dark .VPFlyout {
+  background: #181818 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6) !important;
+  z-index: 100 !important;
+}
+
+/* ======================================== */
+/* RESPONSIVE MOBILE OVERHAUL (< 768px)    */
+/* ======================================== */
+
+@media (max-width: 768px) {
+  /* Hero Spacing & Layout */
+  .VPHomeHero {
+    padding: 24px 12px 16px 12px !important;
+  }
+
+  .VPHomeHero .container {
+    padding: 0 !important;
+  }
+
+  .VPHomeHero .name {
+    font-size: 2.2rem !important;
+    line-height: 1.25 !important;
+  }
+
+  .VPHomeHero .text {
+    font-size: 1.5rem !important;
+    line-height: 1.3 !important;
+  }
+
+  .VPHomeHero .tagline {
+    font-size: 1rem !important;
+    margin-top: 8px !important;
+  }
+
+  .home-hero-image {
+    max-height: 160px !important;
+    margin: 12px auto !important;
+  }
+
+  .VPHomeHero .actions {
+    margin-top: 16px !important;
+    gap: 8px !important;
+  }
+
+  .VPButton.brand,
+  .VPButton.alt {
+    padding: 0 20px !important;
+    font-size: 0.9rem !important;
+    height: 40px !important;
+    line-height: 40px !important;
+  }
+
+  /* Custom Division Banner */
+  .home-cat-banner {
+    padding: 32px 16px !important;
+  }
+
+  .home-cat-banner h2 {
+    font-size: 1.6rem !important;
+  }
+
+  .home-cat-banner p {
+    font-size: 1rem !important;
+  }
+}
+
+/* Mobile Sidebar Drawer (< 959px) */
+@media (max-width: 959px) {
+  .VPSidebar {
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    box-shadow: 5px 0 30px rgba(0, 0, 0, 0.25) !important;
+    z-index: 60 !important;
+  }
+
+  .dark .VPSidebar {
+    background: #141414 !important;
+    backdrop-filter: none !important;
+    box-shadow: 5px 0 30px rgba(0, 0, 0, 0.85) !important;
+    z-index: 60 !important;
+  }
 }

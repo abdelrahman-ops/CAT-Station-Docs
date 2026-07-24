@@ -1,4 +1,4 @@
-# 🎨 Figma Guide for Developers
+# Figma Guide for Developers
 
 ## You Don't Need to Design — You Need to READ
 

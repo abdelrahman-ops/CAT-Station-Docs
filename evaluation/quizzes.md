@@ -1,4 +1,4 @@
-# 🧠 Mini Quizzes (Session Openers)
+# Mini Quizzes (Session Openers)
 
 ## Session 2 Quiz (HTML Recap)
 1. What does `<!DOCTYPE html>` do?

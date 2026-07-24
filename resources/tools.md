@@ -1,4 +1,4 @@
-# 🛠️ Recommended Tools
+# ️ Recommended Tools
 
 ## Essential (Install Before Session 1)
 | Tool | Purpose | Link |

@@ -1,3 +1,7 @@
+---
+outline: deep
+---
+
 # Session 7: Detailed Session Plan
 
 ## Timeline (3 Hours)
@@ -36,7 +40,7 @@ git log --oneline
 - `fix: contact form validation bug`
 - `style: update hero section colors`
 
-### 0:25 – 0:45 | GitHub — Share Your Code ☁️
+### 0:25 – 0:45 | GitHub — Share Your Code ️
 **Step by step:**
 1. Create a GitHub account (if not already)
 2. Create a new repository: "flowspace"
@@ -50,7 +54,7 @@ git push -u origin main
 
 **Write a README.md:**
 ```markdown
-# FlowSpace 🚀
+# FlowSpace 
 A modern SaaS landing page built during the CAT Station Frontend Track.
 
 ## Tech Stack
@@ -65,7 +69,7 @@ A modern SaaS landing page built during the CAT Station Frontend Track.
 Built by [Your Name] — CAT Station 2025
 ```
 
-### 0:45 – 1:05 | Deployment — Go Live! 🚀
+### 0:45 – 1:05 | Deployment — Go Live! 
 **Option A: GitHub Pages**
 1. Go to repo Settings → Pages
 2. Source: Deploy from a branch → main → root
@@ -78,21 +82,21 @@ Built by [Your Name] — CAT Station 2025
 3. Click Deploy → live in ~30 seconds
 4. Get a URL like `flowspace.vercel.app`
 
-**🎉 CELEBRATION MOMENT:** Students open their live URLs on their PHONES and share with each other.
+** CELEBRATION MOMENT:** Students open their live URLs on their PHONES and share with each other.
 
-### 1:05 – 1:15 | ☕ BREAK — Share Your Links!
+### 1:05 – 1:15 |  BREAK — Share Your Links!
 
-### 1:15 – 1:40 | AI for Developers — Your Copilot, Not Your Replacement 🤖
+### 1:15 – 1:40 | AI for Developers — Your Copilot, Not Your Replacement 
 
 **The Golden Rule:**
 > "AI is your copilot, not your pilot. YOU must understand the code."
 
 **1. Smart Prompting (10 min):**
 
-❌ Bad prompt:
+ Bad prompt:
 > "Make me a website"
 
-✅ Good prompt:
+ Good prompt:
 > "I'm a frontend developer using HTML, CSS, and vanilla JavaScript. Create a responsive pricing card component with 3 tiers using CSS Grid. Use a dark theme with these colors: background #0D1117, cards #161B22, primary #6C63FF. Include hover effects with CSS transitions."
 
 **Prompting formula:**
@@ -117,7 +121,7 @@ Copy an error from console and ask:
 2. **Understand after.** Read and understand every line AI generates
 3. **Modify it.** Change at least 3 things to make it yours
 
-### 1:40 – 1:55 | Figma for Developers 🎨
+### 1:40 – 1:55 | Figma for Developers 
 **You don't need to design in Figma — you need to READ it:**
 - How to extract colors (hex codes)
 - How to measure spacing (padding, margin)
@@ -127,7 +131,7 @@ Copy an error from console and ask:
 
 **Quick demo:** Open a Figma file, show how to click elements and see their properties.
 
-### 1:55 – 2:10 | Portfolio & Career Guidance 💼
+### 1:55 – 2:10 | Portfolio & Career Guidance 
 **Building Your Developer Brand:**
 1. **GitHub profile** — Pin your best repos, write good READMEs
 2. **Portfolio website** — FlowSpace IS your first portfolio piece
@@ -137,7 +141,7 @@ Copy an error from console and ask:
 **What to Learn Next:**
 ```
 Your Path:
-HTML/CSS/JS (✅ done!)
+HTML/CSS/JS ( done!)
     ↓
 React.js or Vue.js (next step)
     ↓
@@ -155,7 +159,7 @@ Full-Stack Projects
 - Kevin Powell YouTube (CSS mastery)
 - Traversy Media YouTube (full-stack tutorials)
 
-### 2:10 – 2:40 | Final Project Polish & Practice 🧑‍💻
+### 2:10 – 2:40 | Final Project Polish & Practice ‍
 Students:
 1. Make final code improvements
 2. Push updates to GitHub
@@ -163,7 +167,7 @@ Students:
 4. Help each other with any remaining bugs
 5. Write a complete README.md
 
-### 2:40 – 3:00 | Celebration & Closing 🎉
+### 2:40 – 3:00 | Celebration & Closing 
 - Each student shares their live URL
 - Best projects highlighted
 - Certificates discussion
@@ -171,137 +175,4 @@ Students:
 - "You are now frontend developers. Keep building. Keep shipping."
 - Feedback form shared
 - Q&A for career and learning path questions
-
-
----
-
-# Session 7: Code Snippets
-
-## 1. Git Commands
-```bash
-git init
-git add .
-git commit -m "feat: initial commit"
-git status
-git log --oneline
-git remote add origin https://github.com/user/repo.git
-git branch -M main
-git push -u origin main
-```
-
-## 2. .gitignore
-```
-node_modules/
-.env
-.DS_Store
-*.log
-```
-
-## 3. README Template
-```markdown
-# 🚀 FlowSpace
-A modern SaaS landing page built with HTML, CSS, and JavaScript.
-
-## ✨ Features
-- Responsive design (mobile-first)
-- Dark/Light mode toggle
-- Scroll animations
-- Contact form validation
-- Dynamic content from API
-
-## 🛠️ Tech Stack
-- HTML5 (Semantic)
-- CSS3 (Flexbox, Grid, Variables, Media Queries)
-- JavaScript ES6+ (DOM, Fetch API, localStorage)
-
-## 🔗 Live Demo
-[View Live](https://username.github.io/flowspace)
-
-## 👨‍💻 Author
-Built by **Your Name** — [CAT Station Frontend Track 2025]
-```
-
-## 4. AI Prompt Templates
-```
-DEBUGGING:
-"I'm getting [error message] in my [language]. Here's the relevant code: [paste]. Explain the cause and provide a fix."
-
-COMPONENT:
-"Create a [component] using [tech stack]. Requirements: [list]. Style: [design specs]. Include hover effects and transitions."
-
-LEARNING:
-"Explain [concept] to a beginner frontend developer. Use analogies and give 3 practical examples."
-
-CODE REVIEW:
-"Review this [language] code for best practices, accessibility, and performance. Suggest improvements: [paste code]"
-```
-
-
----
-
-# Session 7: Exercises
-## Activity 1: Git Flow Practice (10 min) 🟢
-Make a small code change, then: `git add .` → `git commit -m "your message"` → `git push`. Verify on GitHub.
-
-## Activity 2: AI Prompt Workshop (10 min) 🟡
-Write 3 AI prompts following the formula: [Role] + [Stack] + [Request] + [Constraints]. Compare results.
-
-## Activity 3: Deploy & Share (15 min) 🟡
-Deploy FlowSpace to GitHub Pages or Vercel. Open it on your phone. Share the link with your neighbor.
-
-## Mini Challenge: README Competition (10 min) 🟢
-Write the best README.md with: project title, description, tech stack, live demo link, screenshot placeholder, author.
-
-
----
-
-# Session 7: Tasks
-## 🟢 Easy
-### Task 1: Push your FlowSpace to GitHub with at least 5 meaningful commits.
-### Task 2: Deploy FlowSpace and share the live URL.
-
-## 🟡 Medium
-### Task 3: Write a professional README with project description, tech stack, features list, and live demo link.
-### Task 4: Use AI to generate a "Back to Top" component, then modify it to match your FlowSpace theme.
-
-## 🔴 Challenge
-### Task 5: Create a second project (personal portfolio page) from scratch, push to GitHub, and deploy.
-### Task 6: Practice 5 different AI prompting strategies: debugging, component generation, code explanation, optimization, and learning a new concept.
-
-
----
-
-# Session 7: Common Mistakes
-
-## 1. "Not a git repository"
-Forgot to run `git init` in the project folder.
-
-## 2. Pushing without committing first
-Must follow the order: `add` → `commit` → `push`. Skipping commit gives an error.
-
-## 3. GitHub Pages showing 404
-- Check that `index.html` is in the root folder (not inside a subfolder)
-- Make sure GitHub Pages source is set to the correct branch
-
-## 4. Authentication errors on push
-- GitHub removed password auth — need a Personal Access Token
-- Or use SSH keys (more complex, save for later)
-
-## 5. AI Dependency Trap
-- Copying AI-generated code without reading it
-- Not being able to modify or debug AI code
-- Fix: "If you can't explain every line, you don't own the code"
-
-## 6. Bad commit messages
-```bash
-# ❌ Bad
-git commit -m "update"
-git commit -m "asdasd"
-git commit -m "fix"
-
-# ✅ Good
-git commit -m "feat: add dark mode toggle"
-git commit -m "fix: contact form email validation"
-git commit -m "style: update pricing card hover effect"
-```
 
